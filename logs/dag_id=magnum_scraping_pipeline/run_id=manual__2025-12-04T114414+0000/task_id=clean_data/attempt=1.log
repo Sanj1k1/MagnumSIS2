@@ -1,0 +1,20 @@
+{"timestamp":"2025-12-04T11:47:53.011677Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-12-04T11:47:53.013584Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/magnum_scrapper_dag.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-12-04T11:47:53.482049Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/magnum_scrapper_dag.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2025-12-04T11:47:53.592621Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-12-04T11:47:53.595186Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-12-04T11:47:53.596966Z","level":"info","event":"Current task name:clean_data","logger":"task.stdout"}
+{"timestamp":"2025-12-04T11:47:53.599837Z","level":"info","event":"Dag name:magnum_scraping_pipeline","logger":"task.stdout"}
+{"timestamp":"2025-12-04T11:47:53.607809Z","level":"info","event":"Starting cleaning...","logger":"root","filename":"magnum_scrapper_dag.py","lineno":19}
+{"timestamp":"2025-12-04T11:47:53.686384Z","level":"info","event":"Missing values before cleaning:","logger":"task.stdout"}
+{"timestamp":"2025-12-04T11:47:53.688004Z","level":"info","event":"category       0","logger":"task.stdout"}
+{"timestamp":"2025-12-04T11:47:53.691153Z","level":"info","event":"name           0","logger":"task.stdout"}
+{"timestamp":"2025-12-04T11:47:53.691734Z","level":"info","event":"old_price    578","logger":"task.stdout"}
+{"timestamp":"2025-12-04T11:47:53.693361Z","level":"info","event":"price        578","logger":"task.stdout"}
+{"timestamp":"2025-12-04T11:47:53.693751Z","level":"info","event":"dtype: int64","logger":"task.stdout"}
+{"timestamp":"2025-12-04T11:47:53.733807Z","level":"info","event":"Cleaning completed. Saved: /opt/airflow/data/clean.csv","logger":"task.stdout"}
+{"timestamp":"2025-12-04T11:47:53.731974Z","level":"info","event":"Cleaning completed.","logger":"root","filename":"magnum_scrapper_dag.py","lineno":21}
+{"timestamp":"2025-12-04T11:47:53.733027Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":215}
+{"timestamp":"2025-12-04T11:47:53.762545Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2025-12-04T11:47:53.762922Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2025-12-04T11:47:53.763062Z","level":"info","event":"Task operator:<Task(PythonOperator): clean_data>","logger":"task.stdout"}
